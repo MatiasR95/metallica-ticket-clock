@@ -1,5 +1,5 @@
 {
- "t": "2026-11-28T17:34:21.622Z",
+ "t": "2026-11-28T17:36:46.139Z",
  "vibee": {
   "fingerprint": "bd3167e123a8",
   "tickets": [
@@ -43,7 +43,8 @@
     "Signature: Sections 405-407",
     "0:401:31924,0:40:31924"
    ]
-  ]
+  ],
+  "error": "curl 28 https://vibee.com/events/metallica-2.4.27-2.6.27-6C593C83"
  },
  "changedAt": "2026-11-19T23:06:46.827Z"
 }
