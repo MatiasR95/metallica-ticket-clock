@@ -554,3 +554,6 @@
 2026-12-09T12:06:46.836Z [history] 2027-02-04: 36/37 listings live, from $437 | 2027-02-06: 36/37 listings live, from $550.1 | history: 13/13 change logs pulled | vibee bd3167e123a8
 2026-12-09T12:36:45.891Z [history] 2027-02-04: 36/37 listings live, from $437 | 2027-02-06: 36/37 listings live, from $550.1 | history: 22/22 change logs pulled | vibee bd3167e123a8
 2026-12-09T18:13:10.692Z [history] 2027-02-04: 36/37 listings live, from $434.26 | 2027-02-06: 36/37 listings live, from $537.77 | history: 48/48 change logs pulled | vibee bd3167e123a8
+2026-12-09T22:04:07.527Z SYNC FAILED fatal: Cannot rebase onto multiple branches.
+2026-12-09T22:04:07.707Z SYNC FAILED fatal: Cannot rebase onto multiple branches.
+2026-12-09T22:06:45.438Z [history] 2027-02-04: 36/37 listings live, from $437 | 2027-02-06: 36/37 listings live, from $542 | history: 48/48 change logs pulled | vibee bd3167e123a8
