@@ -1,7 +1,8 @@
 {
- "t": "2026-12-18T11:00:00.475Z",
+ "t": "2026-12-18T11:30:00.652Z",
  "super": {
-  "available": true
+  "available": true,
+  "error": "403 https://superfan.live/artist/metallicasphere/"
  },
  "changedAt": "2026-12-11T04:13:43.150Z"
 }
