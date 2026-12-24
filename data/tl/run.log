@@ -698,3 +698,7 @@
 2026-12-23T15:36:46.850Z [history] 2027-02-04: 36/37 listings live, from $417 | 2027-02-06: 36/37 listings live, from $539.84 | history: 34/34 change logs pulled | vibee 31933a9ba628
 2026-12-23T16:43:36.291Z [history] 2027-02-04: 36/37 listings live, from $417 | 2027-02-06: 36/37 listings live, from $539.84 | history: 28/28 change logs pulled | vibee 31933a9ba628
 2026-12-23T17:06:47.215Z [history] 2027-02-04: 36/37 listings live, from $417 | 2027-02-06: 36/37 listings live, from $539.84 | history: 8/8 change logs pulled | vibee 31933a9ba628
+2026-12-23T19:49:34.940Z SYNC FAILED fatal: unable to access 'https://github.com/MatiasR95/metallica-ticket-clock.git/': Could not resolve host: github.com
+2026-12-24T00:24:19.361Z SYNC FAILED fatal: unable to access 'https://github.com/MatiasR95/metallica-ticket-clock.git/': Could not resolve host: github.com
+2026-12-24T00:24:20.136Z SYNC FAILED fatal: unable to access 'https://github.com/MatiasR95/metallica-ticket-clock.git/': Could not resolve host: github.com
+2026-12-24T14:23:03.595Z [history] 2027-02-04: 36/37 listings live, from $431 | 2027-02-06: 36/37 listings live, from $539.84 | history: 49/49 change logs pulled | vibee 31933a9ba628
