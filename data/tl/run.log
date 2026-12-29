@@ -782,3 +782,5 @@
 2026-12-29T11:36:48.861Z [history] 2027-02-04: 36/37 listings live, from $441.19 | 2027-02-06: 36/37 listings live, from $542 | history: 34/34 change logs pulled | vibee 31933a9ba628
 2026-12-29T12:06:47.741Z [history] 2027-02-04: 36/37 listings live, from $445.07 | 2027-02-06: 36/37 listings live, from $542 | history: 35/35 change logs pulled | vibee 31933a9ba628
 2026-12-29T12:36:47.365Z [history] 2027-02-04: 36/37 listings live, from $445.07 | 2027-02-06: 36/37 listings live, from $539.84 | history: 41/41 change logs pulled | vibee 31933a9ba628
+2026-12-29T13:34:34.845Z SYNC FAILED fatal: unable to access 'https://github.com/MatiasR95/metallica-ticket-clock.git/': Could not resolve host: github.com
+2026-12-29T13:36:49.066Z [history] 2027-02-04: 36/37 listings live, from $445.07 | 2027-02-06: 36/37 listings live, from $539.84 | history: 34/34 change logs pulled | vibee 31933a9ba628
